@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casos de Estudio - Portal Ético de Uso de IA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="nav-logo">Portal Ético de Uso de IA</h1>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="consejos.html" class="nav-link">Consejos Éticos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="casos.html" class="nav-link active">Casos de Estudio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="reflexiones.html" class="nav-link">Reflexiones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="recursos.html" class="nav-link">Recursos</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Casos de Estudio</h2>
+                <p>Analiza situaciones reales donde el uso de IA presenta dilemas éticos. Haz clic en cada caso para ver el análisis detallado.</p>
+            </div>
+        </section>
+
+        <section class="cases-section">
+            <div class="container">
+                <div class="cases-grid">
+                    <div class="case-card" data-case="1">
+                        <div class="case-header">
+                            <span class="case-tag ethical">Ético</span>
+                            <h3>Investigación con IA</h3>
+                        </div>
+                        <p>Un estudiante usa IA para analizar datos de su investigación y generar gráficos, pero escribe sus propias conclusiones.</p>
+                        <button class="btn btn-outline">Ver Análisis</button>
+                    </div>
+
+                    <div class="case-card" data-case="2">
+                        <div class="case-header">
+                            <span class="case-tag unethical">No Ético</span>
+                            <h3>Ensayo Completo</h3>
+                        </div>
+                        <p>Un estudiante genera un ensayo completo con IA y lo presenta como su propio trabajo sin citar la herramienta.</p>
+                        <button class="btn btn-outline">Ver Análisis</button>
+                    </div>
+
+                    <div class="case-card" data-case="3">
+                        <div class="case-header">
+                            <span class="case-tag ethical">Ético</span>
+                            <h3>Corrección Gramatical</h3>
+                        </div>
+                        <p>Un estudiante usa IA para corregir errores gramaticales en su trabajo, manteniendo su contenido original.</p>
+                        <button class="btn btn-outline">Ver Análisis</button>
+                    </div>
+
+                    <div class="case-card" data-case="4">
+                        <div class="case-header">
+                            <span class="case-tag unethical">No Ético</span>
+                            <h3>Examen Online</h3>
+                        </div>
+                        <p>Un estudiante usa IA durante un examen online para obtener respuestas automáticas a las preguntas.</p>
+                        <button class="btn btn-outline">Ver Análisis</button>
+                    </div>
+
+                    <div class="case-card" data-case="5">
+                        <div class="case-header">
+                            <span class="case-tag ethical">Ético</span>
+                            <h3>Brainstorming</h3>
+                        </div>
+                        <p>Un estudiante usa IA para generar ideas para un proyecto, pero desarrolla y ejecuta el proyecto por su cuenta.</p>
+                        <button class="btn btn-outline">Ver Análisis</button>
+                    </div>
+
+                    <div class="case-card" data-case="6">
+                        <div class="case-header">
+                            <span class="case-tag unethical">No Ético</span>
+                            <h3>Presentación Plagiada</h3>
+                        </div>
+                        <p>Un estudiante genera una presentación completa con IA y no menciona el uso de la herramienta en su exposición.</p>
+                        <button class="btn btn-outline">Ver Análisis</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal para casos de estudio -->
+    <div id="caseModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent">
+                <!-- El contenido se cargará dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Portal Ético de Uso de IA. Promoviendo la responsabilidad académica.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
